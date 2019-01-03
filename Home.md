@@ -28,17 +28,17 @@ Build a name sorter. Given a set of names, order that set first by last name, th
 
 **Example Usage**
 Given a file called unsorted-names-list.txt containing the following list of names;
-* 1. Janet Parsons
-* 1. Vaughn Lewis
-* 1. Adonis Julius Archer
-* 1. Shelby Nathan Yoder
-* 1. Marin Alvarez
-* 1. London Lindsey
-* 1. Beau Tristan Bentley
-* 1. Leo Gardner
-* 1. Hunter Uriah Mathew Clarke
-* 1. Mikayla Lopez
-* 1. Frankie Conner Ritter
+* Janet Parsons
+* Vaughn Lewis
+* Adonis Julius Archer
+* Shelby Nathan Yoder
+* Marin Alvarez
+* London Lindsey
+* Beau Tristan Bentley
+* Leo Gardner
+* Hunter Uriah Mathew Clarke
+* Mikayla Lopez
+* Frankie Conner Ritter
 
 Executing the program in the following way;
 name-sorter ./unsorted-names-list.txt
