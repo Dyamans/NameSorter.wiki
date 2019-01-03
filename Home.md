@@ -1,7 +1,7 @@
 Welcome to the NameSorter wiki!
 
 **About**
-The NameSorter is a c sharp program. It is a names sorting program.
+The NameSorter is a c sharp program. It's a sorting program.
  
 **Project organization**
 * /NameSorter - core NameSorter project
@@ -18,4 +18,14 @@ The NameSorter is a c sharp program. It is a names sorting program.
 
 **Unit testing**
 * NameSorterTest.cs
+
+**Tools for Development**
+ Visual Studio 2017
+ NUnit, NUnit3TestAdapter
+
+**Requirement**
+
+
+
+
 
