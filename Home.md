@@ -62,3 +62,6 @@ and a file in the working directory called sorted-names-list.txt containing the 
 
 **Solution**
 Refer the class NameSorter and test class NameSorterTests will understand the implementation.
+
+**Txt files**
+Two files used unsorted-names-list.txt for reading and sorted-names-list.txt file for writing. Build path used for the reading and writing.
