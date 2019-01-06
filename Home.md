@@ -24,7 +24,7 @@ The NameSorter is a c sharp program. It's a sorting program.
  NUnit2.6.4, NUnit3TestAdapter
 
 **Build, Deploy and Test**
-Travis CI is used to build, deploy and running unit tests.
+Travis CI is used to build, deploy and running unit tests. You can refer the yml file.
 
 **Requirement**
 Build a name sorter. Given a set of names, order that set first by last name, then by any given names the person may have. A name must have at least 1 given name and may have up to 3 given names.
